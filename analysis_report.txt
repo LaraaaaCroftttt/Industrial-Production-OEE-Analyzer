@@ -1,0 +1,38 @@
+=============================================================
+           INDUSTRIAL PRODUCTION OEE ANALYZER
+            SIMULATED MANUFACTURING PERFORMANCE
+=============================================================
+
+Records analyzed:        24
+Total units:             13165
+Good units:              12760
+Rejected units:          405
+Total downtime:          1175 min
+Availability:            89.12%
+Performance:             93.24%
+Quality (unit yield):    96.92%
+Quality (OEE factor):    96.74%
+OVERALL OEE:             80.39%
+
+MACHINE PERFORMANCE
+Machine     Avail%   Perf%    Qual%    OEE% Down(min) Status
+-------------------------------------------------------------
+M01          90.93   93.79    97.72   83.33       245 ON TARGET
+M02          82.59   91.65    94.35   71.42       470 REVIEW
+M03          94.26   94.83    98.23   87.80       155 ON TARGET
+M04          88.70   92.48    96.30   79.00       305 ON TARGET
+
+SHIFT PERFORMANCE
+Shift                OEE%    Down(min)
+Morning             88.65          195
+Afternoon           79.72          400
+Night               72.79          580
+
+Best machine:  M03 (87.80% OEE)
+Review first:  M02 (71.42% OEE)
+Review target: 75% OEE (illustrative)
+
+Aggregation: ideal good-production seconds / planned seconds.
+The OEE quality factor is ideal-time weighted across cycle
+times. Unit yield is reported separately. Zero-denominator
+rates are displayed as 0.00%. Not a real-time control system.
